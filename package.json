@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "audit:prod": "npm audit --omit=dev --audit-level=high",
+    "audit:all": "npm audit"
   },
   "dependencies": {
     "aws-amplify": "^6.18.0",
